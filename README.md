@@ -4,7 +4,7 @@
 
 נגן טלוויזיה לטלפון אנדרואיד ול-Android TV. האפליקציה היא נגן בלבד ואינה מספקת ערוצים או תוכן: כל אחד מוסיף את השרת שלו.
 
-**[הורדת גרסה 0.17.0](https://github.com/sagiasraf-jpg/saloni-tv/raw/main/versions/Saloni-TV-0.17.0.apk)**
+**[הורדת גרסה 0.17.1](https://github.com/sagiasraf-jpg/saloni-tv/raw/main/versions/Saloni-TV-0.17.1.apk)**
 
 עדכונים מותקנים מתוך האפליקציה: הגדרות, סלוני, עדכון האפליקציה.
 
