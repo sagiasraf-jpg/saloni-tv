@@ -4,7 +4,7 @@
 
 סלוני TV הוא נגן וידאו. האפליקציה לא מספקת ערוצים, סרטים או תוכן אחר. כל משתמש מוסיף בעצמו רשימה או שרת שיש לו הרשאה להשתמש בהם.
 
-מה המפתח אוסף: כלום. אין באפליקציה הרשמה, אין בה כלי מעקב או ניתוח, ופרטי השרת, הרשימות והצפייה שלך לא נשלחים למפתח.
+מה המפתח אוסף: כלום. אין באפליקציה הרשמה, למפתח אין בה כלי מעקב או ניתוח, ופרטי השרת, הרשימות והצפייה שלך לא נשלחים למפתח.
 
 מה נשמר במכשיר שלך: פרטי השרת שהוספת (כתובת, שם משתמש וסיסמה או קישור), הפרופילים, המועדפים, היסטוריית הצפייה, התזכורות וההגדרות. פרטי השרת נשמרים מוצפנים. כל אלה נשארים במכשיר ולא נכללים בגיבוי.
 
@@ -12,7 +12,7 @@
 
 חיפוש קולי: כשלוחצים על המיקרופון, נפתח שירות זיהוי הדיבור של המכשיר, בדרך כלל של Google. הוא מקליט ומזהה לפי מדיניות הפרטיות שלו. סלוני מקבל רק את הטקסט, ולא שומר הקלטות.
 
-סריקת קוד: הסורק הוא חלק משירותי Google Play. סלוני מקבל רק את תוכן הקוד ולא מבקש גישה למצלמה.
+סריקת קוד: בגרסה מ-Google Play אין סורק. בגרסה להתקנה ישירה מקובץ הסורק הוא רכיב של Google. סלוני מקבל ממנו רק את תוכן הקוד ולא מבקש גישה למצלמה, אבל הרכיב שולח ל-Google, בצורה מוצפנת, נתונים טכניים לאבחון ולניתוח שימוש: דגם המכשיר, גרסאות המערכת והאפליקציה, מזהה התקנה, ביצועים, שגיאות ופעולות הסורק. הנתונים האלה לא מגיעים למפתח.
 
 טלפון וטלוויזיה: העברת רשימה והשלט מהטלפון עובדים ברשת הביתית, ישירות בין המכשירים ואחרי אישור שלך.
 
@@ -22,7 +22,7 @@
 
 מחיקה: מחיקת רשימה בהגדרות מוחקת את הפרטים שלה מהמכשיר. הסרת האפליקציה מוחקת את כל מה ששמרה.
 
-ילדים: האפליקציה לא מיועדת במיוחד לילדים ולא אוספת מידע מאף משתמש. פרופיל ילדים מסתיר תכנים, אבל לא מחליף השגחה של הורה.
+ילדים: האפליקציה לא מיועדת במיוחד לילדים, והמפתח לא אוסף מידע מאף משתמש. פרופיל ילדים מסתיר תכנים, אבל לא מחליף השגחה של הורה.
 
 שינויים: אם המדיניות תשתנה, הנוסח החדש יופיע כאן עם תאריך מעודכן.
 
@@ -36,7 +36,7 @@ Updated: January 1, 2027
 
 Saloni TV is a video player. The app does not provide channels, movies or other content. Each user adds a playlist or server that they have permission to use.
 
-What the developer collects: nothing. The app has no registration and no tracking or analytics tools, and your server details, lists and viewing are not sent to the developer.
+What the developer collects: nothing. The app has no registration, the developer has no tracking or analytics tools in it, and your server details, lists and viewing are not sent to the developer.
 
 What is kept on your device: the server details you added (address, user name and password, or a link), profiles, favorites, viewing history, reminders and settings. Server details are stored encrypted. All of this stays on the device and is not included in backups.
 
@@ -44,7 +44,7 @@ The server you added: to show and play content, the app connects directly to the
 
 Voice search: pressing the microphone opens the device's speech recognition service, usually Google's. It records and recognizes speech under its own privacy policy. Saloni receives only the text and keeps no recordings.
 
-Code scanning: the scanner is part of Google Play services. Saloni receives only the content of the code and does not ask for access to the camera.
+Code scanning: the version from Google Play has no scanner. In the version installed directly from a file, the scanner is a Google component. Saloni receives from it only the content of the code and does not ask for access to the camera, but the component sends Google, encrypted, technical data for diagnostics and usage analytics: device model, system and app versions, an installation identifier, performance, errors and scanner events. This data does not reach the developer.
 
 Phone and TV: transferring a list and using the phone as a remote work on your home network, directly between the devices and after you approve.
 
@@ -54,7 +54,7 @@ Permissions: internet, in order to play. Notifications, exact timing and running
 
 Deletion: deleting a playlist in the settings removes its details from the device. Uninstalling the app deletes everything it saved.
 
-Children: the app is not directed at children and collects no information from any user. The kids profile hides content, but does not replace a parent's supervision.
+Children: the app is not directed at children, and the developer collects no information from any user. The kids profile hides content, but does not replace a parent's supervision.
 
 Changes: if this policy changes, the new text will appear here with an updated date.
 
